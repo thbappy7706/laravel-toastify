@@ -41,7 +41,7 @@ For example:
 1. Go to https://github.com
 2. Click "New repository" (green button)
 3. **Repository name:** `laravel-toastify`
-4. **Description:** "A beautiful, customizable toast notification package for Laravel Blade and Livewire v4"
+4. **Description:** "A beautiful, customizable toast notification package for Laravel Blade and Livewire v3"
 5. **Visibility:** Public (required for free Packagist)
 6. **DO NOT** initialize with README (you already have one)
 7. Click "Create repository"

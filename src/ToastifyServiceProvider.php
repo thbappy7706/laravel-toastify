@@ -38,8 +38,6 @@ class ToastifyServiceProvider extends ServiceProvider
             return "<?php echo view('toastify::container')->render(); ?>";
         });
 
-        // Register Blade component
-        Blade::component('toastify::components.toast', 'toast');
     }
 
     public function register(): void

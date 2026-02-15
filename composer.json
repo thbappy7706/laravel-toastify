@@ -1,6 +1,6 @@
 {
     "name": "thbappy7706/laravel-toastify",
-    "description": "A beautiful, customizable toast notification package for Laravel Blade and Livewire v4 with bouncing animations inspired by react-toastify",
+    "description": "A beautiful, customizable toast notification package for Laravel Blade and Livewire v3 with bouncing animations inspired by react-toastify",
     "keywords": [
         "laravel",
         "livewire",
@@ -10,7 +10,7 @@
         "alerts",
         "flash-messages",
         "laravel-notifications",
-        "livewire-v4",
+        "livewire-v3",
         "toast-notifications",
         "bounce-animation"
     ],
@@ -26,11 +26,11 @@
     ],
     "require": {
         "php": "^8.1|^8.2|^8.3",
-        "illuminate/support": "^10.0|^11.0",
+        "illuminate/support": "^10.0|^11.0|^12.0",
         "livewire/livewire": "^3.0"
     },
     "require-dev": {
-        "orchestra/testbench": "^8.0|^9.0",
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
         "phpunit/phpunit": "^10.0"
     },
     "autoload": {
