@@ -6,7 +6,8 @@
 
 A feature-rich, customizable toast notification package for Laravel Blade and Livewire v4, inspired by react-toastify. Includes beautiful bouncing animations and extensive customization options.
 
-![Laravel Toastify Demo](https://via.placeholder.com/800x400/667eea/ffffff?text=Laravel+Toastify+Demo)
+## 🚀 Live Demo
+👉 [View Live Demo](https://thbappy7706.github.io/laravel-toastify/demo.html)
 
 ## Features
 
