@@ -1,0 +1,66 @@
+{
+    "name": "thbappy7706/laravel-toastify",
+    "description": "A beautiful, customizable toast notification package for Laravel Blade and Livewire v4 with bouncing animations inspired by react-toastify",
+    "keywords": [
+        "laravel",
+        "livewire",
+        "toast",
+        "notifications",
+        "toastify",
+        "alerts",
+        "flash-messages",
+        "laravel-notifications",
+        "livewire-v4",
+        "toast-notifications",
+        "bounce-animation"
+    ],
+    "homepage": "https://github.com/thbappy7706/laravel-toastify",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Tanvir Hossen Bappy",
+            "email": "tanvirbappy7706@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "illuminate/support": "^10.0|^11.0",
+        "livewire/livewire": "^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Toastify\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Toastify\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Toastify\\Laravel\\ToastifyServiceProvider"
+            ],
+            "aliases": {
+                "Toastify": "Toastify\\Laravel\\Facades\\Toastify"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
