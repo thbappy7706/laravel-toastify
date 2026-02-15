@@ -17,7 +17,7 @@ All notable changes to `laravel-toastify` will be documented in this file.
 - Multiple theme support (Light, Dark, Colored)
 - RTL support
 - Responsive design
-- Livewire v3 integration
+- Livewire v3/v4 integration
 - Traditional Blade support
 - JavaScript API for frontend toasts
 - Stackable notifications
@@ -33,14 +33,14 @@ All notable changes to `laravel-toastify` will be documented in this file.
 - 🌙 Multiple theme variations
 - 🌍 Full RTL language support
 - 📱 Mobile-responsive design
-- ⚡ Livewire v3 real-time updates
+- ⚡ Livewire v3/v4 real-time updates
 - 🎭 Stackable notifications
 - 🎨 Highly customizable via config and CSS variables
 
 ### Requirements
 - PHP 8.1 or higher
 - Laravel 10.x, 11.x, or 12.x
-- Livewire 3.x
+- Livewire 3.x or 4.x
 
 ## [Unreleased]
 

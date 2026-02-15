@@ -3,7 +3,6 @@
 namespace Toastify\Laravel\Livewire;
 
 use Livewire\Component;
-use Livewire\Attributes\On;
 
 class ToastContainer extends Component
 {
@@ -12,6 +11,13 @@ class ToastContainer extends Component
     public string $transition = 'bounce';
     public bool $newestOnTop = true;
     public bool $rtl = false;
+
+    // Ensure compatibility across Livewire v3 and v4 by also defining $listeners
+    protected $listeners = [
+        'toast:add' => 'addToast',
+        'toast:remove' => 'removeToast',
+        'toast:clear' => 'clearAll',
+    ];
 
     public function mount(
         ?string $position = null,
@@ -31,7 +37,6 @@ class ToastContainer extends Component
         }
     }
 
-    #[On('toast:add')]
     public function addToast(array $toast): void
     {
         $toast['id'] = $toast['id'] ?? uniqid('toast_', true);
@@ -45,14 +50,12 @@ class ToastContainer extends Component
         $this->dispatch('toast:added', id: $toast['id']);
     }
 
-    #[On('toast:remove')]
     public function removeToast(string $id): void
     {
         $this->toasts = array_filter($this->toasts, fn($toast) => $toast['id'] !== $id);
         $this->toasts = array_values($this->toasts);
     }
 
-    #[On('toast:clear')]
     public function clearAll(): void
     {
         $this->toasts = [];

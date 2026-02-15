@@ -25,8 +25,7 @@ Before publishing, make sure you have:
 
 ```json
 {
-    "name": "your-github-username/laravel-toastify",
-    // ... rest of the file
+    "name": "your-github-username/laravel-toastify"
 }
 ```
 
@@ -41,7 +40,7 @@ For example:
 1. Go to https://github.com
 2. Click "New repository" (green button)
 3. **Repository name:** `laravel-toastify`
-4. **Description:** "A beautiful, customizable toast notification package for Laravel Blade and Livewire v3"
+4. **Description:** "A beautiful, customizable toast notification package for Laravel Blade and Livewire v3/v4"
 5. **Visibility:** Public (required for free Packagist)
 6. **DO NOT** initialize with README (you already have one)
 7. Click "Create repository"
@@ -177,7 +176,9 @@ Follow semantic versioning (MAJOR.MINOR.PATCH):
     "description": "Clear description",
     "type": "library",
     "license": "MIT",
-    "authors": [...]
+    "authors": [
+        { "name": "Your Name", "email": "you@example.com" }
+    ]
 }
 ```
 

@@ -4,7 +4,7 @@
 [![Total Downloads](https://img.shields.io/packagist/dt/thbappy7706/laravel-toastify.svg?style=flat-square)](https://packagist.org/packages/thbappy7706/laravel-toastify)
 [![License](https://img.shields.io/packagist/l/thbappy7706/laravel-toastify.svg?style=flat-square)](https://packagist.org/packages/thbappy7706/laravel-toastify)
 
-A feature-rich, customizable toast notification package for Laravel Blade and Livewire v3, inspired by react-toastify. Includes beautiful bouncing animations and extensive customization options.
+A feature-rich, customizable toast notification package for Laravel Blade and Livewire v3/v4, inspired by react-toastify. Includes beautiful bouncing animations and extensive customization options.
 
 ## 🚀 Live Demo
 👉 [View Live Demo](https://thbappy7706.github.io/laravel-toastify/demo.html)
@@ -21,14 +21,14 @@ A feature-rich, customizable toast notification package for Laravel Blade and Li
 🌙 **Multiple Themes**: Light, Dark, Colored  
 🌍 **RTL Support**: Right-to-left text direction  
 📱 **Responsive**: Mobile-friendly  
-⚡ **Livewire v3 Compatible**: Real-time updates
+⚡ **Livewire v3/v4 Compatible**: Real-time updates
 🎭 **Stackable**: Multiple toasts display beautifully  
 
 ## Requirements
 
 - PHP 8.1+
 - Laravel 10.x, 11.x, or 12.x
-- Livewire 3.x
+- Livewire 3.x or 4.x
 
 ## Installation
 
